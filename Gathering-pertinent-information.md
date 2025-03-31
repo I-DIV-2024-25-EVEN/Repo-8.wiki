@@ -1,1 +1,0 @@
-Gathering pertinent information
