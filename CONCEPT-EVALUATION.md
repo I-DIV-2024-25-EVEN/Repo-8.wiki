@@ -10,3 +10,7 @@ Product architecture
 
 ![image](https://github.com/user-attachments/assets/c2145fbd-ff3b-4ffc-afb4-cfd69b920956)
 
+
+
+![image](https://github.com/user-attachments/assets/6c5dfd1f-d31f-43a7-babc-06b3181fa764)
+
